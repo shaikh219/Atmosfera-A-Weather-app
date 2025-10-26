@@ -1,70 +1,120 @@
-# Getting Started with Create React App
+# Weather Dashboard
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A modern, responsive Weather Dashboard built with **React**. This app allows users to search for any city and view the current weather along with a 5-day forecast.
 
-## Available Scripts
 
-In the project directory, you can run:
+## **Project Structure**
 
-### `npm start`
+weather-dashboard/
+├── public/
+│   └── index.html         # HTML template with <div id="root"></div>
+├── src/
+│   ├── App.jsx            # Main React component
+│   ├── index.jsx          # Entry point, renders App into DOM
+│   ├── index.css          # Global styles
+│   ├── components/        # Reusable UI components
+│   │   ├── Header.jsx
+│   │   ├── SearchBar.jsx
+│   │   ├── WeatherCard.jsx
+│   │   ├── ForecastCard.jsx
+│   │   └── LoadingSpinner.jsx
+│   ├── utils/             # Helper functions & API calls
+│   │   ├── api.js         # Fetch weather & forecast data
+│   │   └── helpers.js     # Functions like getWeatherIcon, formatDate, processForecastData
+│   └── App.css            # Styles specific to App component
+├── package.json           # Project dependencies and scripts
+└── .env                   # Environment variables (API key)
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+## **Features**
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+- Search for any city worldwide  
+- Display current weather (temperature, humidity, wind speed, etc.)  
+- 5-day forecast with high/low temperatures and weather conditions  
+- Responsive and mobile-friendly UI  
+- Loading spinner while fetching data  
+- Error handling for invalid city input  
 
-### `npm test`
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
 
-### `npm run build`
+## **Getting Started**
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+### **Prerequisites**
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+- Node.js >= 14.x
+- npm >= 6.x  
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+### **Installation**
 
-### `npm run eject`
+1. Clone the repository:
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+git clone https://github.com/your-username/weather-dashboard.git
+cd weather-dashboard
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+2. Install dependencies:
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
 
-## Learn More
+npm install
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+3. Create a `.env` file in the root directory with your OpenWeatherMap API key:
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+```
+REACT_APP_WEATHER_API_KEY=your_api_key_here
+```
 
-### Code Splitting
+### **Running the App**
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
 
-### Analyzing the Bundle Size
+npm start
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
 
-### Making a Progressive Web App
+* The app will run on [http://localhost:3000](http://localhost:3000)
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+### **Building for Production**
 
-### Advanced Configuration
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+npm run build
 
-### Deployment
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+* Production-ready files will be in the `build/` folder
 
-### `npm run build` fails to minify
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+
+## **Technologies Used**
+
+* React 18
+* JavaScript (ES6+)
+* HTML5 & CSS3
+* OpenWeatherMap API
+
+
+
+## **Folder Highlights**
+
+* `components/` → Modular, reusable UI components
+* `utils/` → API calls and helper functions for cleaner code
+* `App.jsx` → Main app logic
+* `index.jsx` → Entry point connecting React to HTML
+
+
+
+## **Contributing**
+
+1. Fork the repository
+2. Create a feature branch: `git checkout -b feature-name`
+3. Commit your changes: `git commit -m "Add feature"`
+4. Push to the branch: `git push origin feature-name`
+5. Create a Pull Request
+
+
+
+## **License**
+
+This project is licensed under the MIT License.
+
+
+
+## **Acknowledgments**
+
+* OpenWeatherMap API for weather data
+* React documentation and community resources
